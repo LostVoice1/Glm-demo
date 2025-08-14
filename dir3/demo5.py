@@ -18,5 +18,6 @@ messages = [
 # 3. 调用模型并获取响应
 response = chat_model.invoke(messages)
 
+
 # 4. 解析输出内容（直接提取文本）
 print(response.content)
